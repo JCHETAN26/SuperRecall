@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thumb-green-600::-webkit-scrollbar-thumb {
+  background-color: rgb(34, 197, 94);
+  border-radius: 3px;
+}
+
+.scrollbar-track-black::-webkit-scrollbar-track {
+  background-color: rgb(0, 0, 0);
+  border-radius: 3px;
+}
+
+/* Animation delays */
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Glow effects */
+.glow-green {
+  box-shadow: 0 0 25px rgba(34, 197, 94, 0.4);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.4);
+}
+
+.glow-lime {
+  box-shadow: 0 0 25px rgba(132, 204, 22, 0.4);
+}
+
+/* Neural network animation */
+@keyframes neural-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.1); }
+}
+
+.neural-pulse {
+  animation: neural-pulse 2s ease-in-out infinite;
+}
+
+/* Mathematical formula styling */
+.katex {
+  font-size: 1.1em;
+  color: var(--foreground);
+}
+
+.katex-display {
+  margin: 1em 0;
+  padding: 0.8em;
+  background: rgba(34, 197, 94, 0.05);
+  border-left: 3px solid rgb(34, 197, 94);
+  border-radius: 0.5rem;
+}
+
+.katex .base {
+  color: var(--foreground);
+}
+
+/* Math expressions in text */
+.math-inline {
+  background: rgba(34, 197, 94, 0.1);
+  padding: 0.1em 0.3em;
+  border-radius: 0.3em;
+  display: inline-block;
+  margin: 0 0.1em;
+}
+
+/* Quantum notation styling */
+.katex .mord.quantum {
+  color: rgb(34, 197, 94);
+}
+
+/* Mathematical operators */
+.katex .mbin, .katex .mrel {
+  color: rgb(16, 185, 129);
+}
+
+/* Mathematical functions */
+.katex .mop {
+  color: rgb(132, 204, 22);
+}
